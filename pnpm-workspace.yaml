@@ -7,7 +7,7 @@ blockExoticSubdeps: true
 allowBuilds:
   esbuild: false
 overrides:
-  vite@7: ">=7.3.7 <8"
+  vite@7: ">=7.3.8 <8"
   postcss@8: ">=8.5.23 <9"
   nanoid@3: ">=3.3.18 <4"
   esbuild: ">=0.28.1"
